@@ -1,0 +1,7 @@
+langchain==1.5.2
+langchain-core==1.8.4
+langchain-community==0.4.2
+langchain-groq==1.2.1
+langchain-openai==1.8.5
+python-dotenv==1.2.4
+colorama==0.4.6
